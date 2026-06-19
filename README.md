@@ -77,12 +77,4 @@ Total Attempts: 3
 - User Input Handling
 - Problem Solving
 
-## 👨‍💻 Author
 
-Your Name
-
-SkillCraft Technology Internship
-
-## 📜 License
-
-This project is created for educational and internship purposes.
